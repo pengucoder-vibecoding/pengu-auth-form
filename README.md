@@ -60,5 +60,5 @@ Also add rate limiting on sign-in before going live.
 |---|---|
 | ![v1](docs/v1-mobile-errors.png) | ![v0.1.0](docs/v2-mobile-errors.png) |
 
-Built and tested with Next.js 16.5.0, Tailwind CSS 4.3.3, React 19.3.1.
+Built and tested with Next.js 16.5.3, Tailwind CSS 4.3.3, React 19.3.1.
 Checked with [pengu-ui-check](https://github.com/pengucoder-vibecoding/pengu-ui-check).
